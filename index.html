@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="header-content">
+        <div class="header-title-section">
+            <h1>Welcome to Ayushi's Blog</h1>
+            <p class="tagline">Sharing thoughts about tech, life and learning</p>
+        </div>
+        <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+            <i class="fas fa-moon"></i>
+        </button>
+    </div>
+
+    <!-- Navigation between posts -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#post1" class="nav-link">Summer Training</a></li>
+            <li><a href="#post2" class="nav-link">CSS Styling</a></li>
+            <li><a href="#post3" class="nav-link">JavaScript</a></li>
+        </ul>
+    </nav>
+
+    <!-- Search bar -->
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search blog posts...">
+        <button onclick="searchPosts()" class="search-btn"><i class="fas fa-search"></i> Search</button>
+    </div>
+</header>
+
+<main class="content">
+
+    <!-- BLOG POST 1 -->
+    <article class="post" id="post1" data-title="Summer Training">
+        <div class="post-header">
+            <div>
+                <h2 class="post-title">Summer Training Program</h2>
+                <div class="post-meta">
+                    <span class="author"><i class="fas fa-user"></i> By Ayushi</span>
+                    <span class="date"><i class="fas fa-calendar"></i> 01 July 2025, 09:30 AM</span>
+                    <span class="read-time"><i class="fas fa-clock"></i> 8 min read</span>
+                </div>
+            </div>
+            <span class="post-tag">Experience</span>
+        </div>
+        <img src="https://via.placeholder.com/800x300?text=Summer+Training" alt="Summer Training image" class="post-image">
+        <p class="post-body">
+            This summer was not just about learning Generative AI—it was about memories I’ll carry forever. I went to IIT Kanpur for a summer training program under EICT Academy, and I wasn’t alone. I went with four of my friends, and honestly, that made the entire experience ten times more special.</p>
+            Staying in the hostel was a completely new experience for me. We lived in Hall 6, and the first night felt uncomfortable. Because of the <strong>new bed and unfamiliar environment</strong>, I couldn't sleep properly. Everything felt different — the room, the silence, and the routine. But after one day, things slowly started feeling normal, and the hostel gradually began to feel like a second home.</P>
+            <p>Our mornings started early with breakfast, followed by getting ready for lectures. The mess food, early schedules, and sleepy faces became part of our daily routine. Some days were smooth, while on other days we got late for lectures and literally ran from our hostel, bags in hand, laughing and hoping we would still make it on time. Those rushed moments, which felt stressful then, are now some of my favorite memories.</p>
+            The <strong>Generative AI lectures</strong> were engaging and informative. Learning in such an academic environment felt different from regular college classes. Sitting in classrooms at IIT Kanpur gave me motivation and confidence, and every session added something valuable to my understanding.
+            After long academic days, evenings were usually calm. Sometimes we walked around the campus, sometimes we cycled, and sometimes we just sat together talking. The campus felt peaceful during those hours, and those simple moments helped us unwind and connect with each other.
+            Nights were my favorite part of the day. No matter how tired we were, we always found the energy to <strong>play TDS late at night</strong>. We laughed, talked, and forgot about time. Almost every night ended with <strong>ice cream</strong>, slow walks around the campus, and conversations that ranged from future dreams to random thoughts.
+            For two days, it <strong>rained heavily</strong>, and instead of feeling irritated, we enjoyed it completely. Walking in the rain, getting drenched, laughing, and still <strong>attending lectures despite the rain</strong> made those days unforgettable. The campus looked even more beautiful in the rain, and everything felt calm and refreshing.
+            One of the most exciting experiences during the training was visiting the <strong>Flight Laboratory</strong>. Seeing real research labs and equipment felt inspiring. The <strong>drone session</strong> was a highlight — watching drones up close and understanding how they work made technology feel real and practical.
+            As the days passed, I realized this experience was slowly changing me. Living away from home, adjusting to a new routine, and managing everything on my own made me more confident and independent. There were moments when I felt tired or missed home, but being surrounded by friends made everything easier. Sharing laughter, rain-soaked walks, late-night games, and quiet conversations turned ordinary days into meaningful memories.
+            This summer training was not just about Generative AI. It was about <strong>friendship, growth, independence, and learning to enjoy small moments</strong>. This was my first blog, and this experience at IIT Kanpur gave me lessons and memories that I will always carry with me.</p>
+
+        <!-- Comment section -->
+        <section class="comments">
+            <h3>Comments</h3>
+            <ul class="comment-list" id="comments-post1"></ul>
+
+            <form class="comment-form" onsubmit="addComment(event, 'post1')">
+                <input type="text" name="name" placeholder="Your name" required>
+                <textarea name="message" rows="3" placeholder="Write a comment..." required></textarea>
+                <button type="submit">Add Comment</button>
+            </form>
+        </section>
+    </article>
+
+    <!-- BLOG POST 2 -->
+    <article class="post" id="post2" data-title="css styling">
+        <div class="post-header">
+            <div>
+                <h2 class="post-title">Styling Pages with CSS</h2>
+                <div class="post-meta">
+                    <span class="author"><i class="fas fa-user"></i> By Ayushi</span>
+                    <span class="date"><i class="fas fa-calendar"></i> 05 July 2025, 02:15 PM</span>
+                    <span class="read-time"><i class="fas fa-clock"></i> 3 min read</span>
+                </div>
+            </div>
+            <span class="post-tag">CSS</span>
+        </div>
+        <img src="https://via.placeholder.com/800x300?text=CSS+Styling" alt="CSS image" class="post-image">
+        <p class="post-body">
+            CSS (Cascading Style Sheets) controls the look and feel of a website.
+            With CSS you can change colors, fonts, layouts and make the design responsive.
+        </p>
+
+        <section class="comments">
+            <h3>Comments</h3>
+            <ul class="comment-list" id="comments-post2"></ul>
+
+            <form class="comment-form" onsubmit="addComment(event, 'post2')">
+                <input type="text" name="name" placeholder="Your name" required>
+                <textarea name="message" rows="3" placeholder="Write a comment..." required></textarea>
+                <button type="submit">Add Comment</button>
+            </form>
+        </section>
+    </article>
+
+    <!-- BLOG POST 3 -->
+    <article class="post" id="post3" data-title="javascript magic">
+        <div class="post-header">
+            <div>
+                <h2 class="post-title">Adding Interactivity with JavaScript</h2>
+                <div class="post-meta">
+                    <span class="author"><i class="fas fa-user"></i> By Ayushi</span>
+                    <span class="date"><i class="fas fa-calendar"></i> 10 July 2025, 11:45 AM</span>
+                    <span class="read-time"><i class="fas fa-clock"></i> 4 min read</span>
+                </div>
+            </div>
+            <span class="post-tag">JavaScript</span>
+        </div>
+        <img src="https://via.placeholder.com/800x300?text=JavaScript" alt="JavaScript image" class="post-image">
+        <p class="post-body">
+            JavaScript makes web pages dynamic. You can respond to user actions, validate forms,
+            create sliders, and update content without reloading the page.
+        </p>
+
+        <section class="comments">
+            <h3>Comments</h3>
+            <ul class="comment-list" id="comments-post3"></ul>
+
+            <form class="comment-form" onsubmit="addComment(event, 'post3')">
+                <input type="text" name="name" placeholder="Your name" required>
+                <textarea name="message" rows="3" placeholder="Write a comment..." required></textarea>
+                <button type="submit">Add Comment</button>
+            </form>
+        </section>
+    </article>
+
+</main>
+
+<!-- Back to Top Button -->
+<button class="back-to-top" id="backToTop" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>About</h3>
+            <p>A personal blog sharing insights on tech, coding, and personal growth.</p>
+        </div>
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#post1">Summer Training</a></li>
+                <li><a href="#post2">CSS Styling</a></li>
+                <li><a href="#post3">JavaScript</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Follow</h3>
+            <div class="social-links">
+                <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 My Blog. All rights reserved. | Crafted with <i class="fas fa-heart"></i> by Ayushi</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
